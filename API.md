@@ -6,9 +6,28 @@ This API provides functionality for Device Management, Device Control, etc.
 
 ## Get Device
 
-Returns a certain Device information, by passing an identifier.
+Returns a Device
 
-> GET `[host]/devices/{device_id}`
+### Request
+
+> GET `/devices/{device_id}`
+
+#### Path Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| `device_id` | integer | ID of the device we want to return |
+
+### Response
+
+#### Body
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| `id` | integer | ID of the device |
+| `natural_id` | string | Real world ID of the device |
+| `name` | string | Name of the device |
+
 
 ## Get Device Details
 
